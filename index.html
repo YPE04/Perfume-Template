@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="img/Logo.png" class="shadow-drop-2-center" alt="Logo"></a>
+        </div>
+        <div class="menu">
+            <ul class="menu__list">
+                <li class="menu__item"><a class="menu__link active" href="index.html">home</a></li>
+                <li class="menu__item"><a class="menu__link" href="about.html">about us</a></li>
+                <li class="menu__item"><a class="menu__link" href="shop.html">shop</a></li>
+                <li class="menu__item"><a class="menu__link" href="contact.html">contact us</a></li>
+            </ul>
+        </div>
+        <div class="icon">
+            <ul class="icon__list">
+                <li class="icon__item hamburger"><a class="icon__link" href="#"><i class="fa fa-bars"></i></a></li>
+                <li class="icon__item"><a class="icon__link" href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                </li>
+                <li class="icon__item"><a class="icon__link" href="login.html"><i class="fa fa-user"></i></a></li>
+                <li class="icon__item"><a class="icon__link" href="#"><i class="fa fa-heart"></i></a></li>
+                <li class="icon__item"><a class="icon__link" href="#"><i class="fa fa-shopping-cart"></i></a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <h1 class="page__title">Violetta Perfume Gallery</h1>
+        <!-- Swiper -->
+        <div class="swiper mySwiper swiper__container">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slider__image">
+                    <img src="img/Product2.jpg" class="slider__img">
+                </div>
+
+                <div class="swiper-slide slider__image">
+                    <img src="img/Product5.jpg" class="slider__img">
+                </div>
+
+                <div class="swiper-slide slider__image">
+                    <img src="img/Product12.jpg" class="slider__img">
+                </div>
+
+                <div class="swiper-slide slider__image">
+                    <img src="img/Product15.jpg" class="slider__img">
+                </div>
+
+                <div class="swiper-slide slider__image">
+                    <img src="img/Product17.jpg" class="slider__img">
+                </div>
+
+                <div class="swiper-slide slider__image">
+                    <img src="img/Product24.jpg" class="slider__img">
+                </div>
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div data-aos="fade-up">
+            <h2 class="page__title">Best Sellers</h2>
+            <div class="product__container">
+                <div class="product__item">
+                    <div class="product__image">
+                        <img src="img/Product9.jpg" alt="Versace-Bright-Crystal-Absolu" class="product__img">
+                    </div>
+                    <div class="product__data">
+                        <h2 class="product__name">Bright Crystal Absolu</h2>
+                        <p class="product__price">Price - <span>$108.95</span></p>
+                        <p class="product__desc">A richer, more intense version of the classic Bright Crystal. Opens
+                            with
+                            frosted yuzu and pomegranate, heart of peony, magnolia & lotus, ending on a warm base of
+                            amber,
+                            musk & mahogany.</p>
+                        <a href="#" class="cart__icon"><i class="fa fa-shopping-cart"></i></a>
+                    </div>
+                    <button onclick="window.location.href='details.html'" class="btn">View Detail</button>
+                </div>
+
+                <div class="product__item">
+                    <div class="product__image">
+                        <img src="img/Product13.jpg" alt="Bvlgari-Omnia-Crystalline" class="product__img">
+                    </div>
+                    <div class="product__data">
+                        <h2 class="product__name">Omnia Crystalline</h2>
+                        <p class="product__price">Price - <span>$143</span></p>
+                        <p class="product__desc">Delicate aquatic floral fragrance inspired by lotus and peony. Features
+                            crisp nashi pear, bamboo, and bamboo accord, with base notes of warm balsa wood and crystal
+                            musks. The Eau de Parfum intensifies the original with added green mandarin, jasmine
+                            absolutes,
+                            and sandalwood.</p>
+
+                        <a href="#" class="cart__icon"><i class="fa fa-shopping-cart"></i></a>
+                    </div>
+                    <button onclick="window.location.href='details.html'" class="btn">View Detail</button>
+                </div>
+
+                <div class="product__item">
+                    <div class="product__image">
+                        <img src="img/Product22.jpg" alt="Armani-Aqua-Di-Gio-Profumo" class="product__img">
+                    </div>
+                    <div class="product__data">
+                        <h2 class="product__name">Aqua Di Gio Profumo</h2>
+                        <p class="product__price">Price - <span>$145</span></p>
+                        <p class="product__desc">A deeper, refined aquatic-woody men's scent. Opens with fresh bergamot
+                            and
+                            marine accord, followed by jasmine, rosemary, and pepper. Anchored in incense and patchouli,
+                            it's complex, elegant, and suitable for daily wear—even in refined settings. Highly praised
+                            by
+                            fans for longevity and versatility.</p>
+                        <a href="#" class="cart__icon"><i class="fa fa-shopping-cart"></i></a>
+                    </div>
+                    <button onclick="window.location.href='details.html'" class="btn">View Detail</button>
+                </div>
+
+                <div class="product__item">
+                    <div class="product__image">
+                        <img src="img/Product2.jpg" alt="Victorias-Secret-bombshell" class="product__img">
+                    </div>
+                    <div class="product__data">
+                        <h2 class="product__name">Bombshell</h2>
+                        <p class="product__price">Price - <span>$105.95</span></p>
+                        <p class="product__desc">A vibrant fruity-floral Eau de Parfum featuring top notes of purple
+                            passion
+                            fruit, heart notes of peony and orchid, and a soft, musky base. Noted for its bold,
+                            confident
+                            aura and strong longevity.</p>
+                        <a href="#" class="cart__icon"><i class="fa fa-shopping-cart"></i></a>
+                    </div>
+                    <button onclick="window.location.href='details.html'" class="btn">View Detail</button>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up">
+            <h2 class="page__title">New Products</h2>
+            <div class="product__container">
+                <div class="product__item">
+                    <div class="product__image">
+                        <img src="img/Product7.jpg" alt="Escada-Sexy-Graffiti" class="product__img">
+                    </div>
+                    <div class="product__data">
+                        <h2 class="product__name">Sexy Graffiti</h2>
+                        <p class="product__price">Price - <span>$100</span></p>
+                        <p class="product__desc">A vibrant 2002 release—sparkling fruity-floral with top notes of wild
+                            strawberry, raspberry, pink grapefruit; heart of lily-of-the-valley, red peony, violet; and
+                            a
+                            creamy base of cashmere wood and vanilla. It's youthful, playful, and perfect for summer
+                            vibes.
+                        </p>
+                        <a href="#" class="cart__icon"><i class="fa fa-shopping-cart"></i></a>
+                    </div>
+                    <button onclick="window.location.href='details.html'" class="btn">View Detail</button>
+                </div>
+
+                <div class="product__item">
+                    <div class="product__image">
+                        <img src="img/Product3.jpg" alt="Victorias-Secret-Angel-Gold" class="product__img">
+                    </div>
+                    <div class="product__data">
+                        <h2 class="product__name">Angel Gold</h2>
+                        <p class="product__price">Price - <span>$129.99</span></p>
+                        <p class="product__desc">A warm fruity-floral fragrance built on sparkling bergamot, lush
+                            gardenia
+                            heart, and wrapped in cocooning musk for a soft golden glow. Crafted to feel like "a sky
+                            full of
+                            stars"—bright, radiant, and joyfully uplifting.</p>
+                        <a href="#" class="cart__icon"><i class="fa fa-shopping-cart"></i></a>
+                    </div>
+                    <button onclick="window.location.href='details.html'" class="btn">View Detail</button>
+                </div>
+
+                <div class="product__item">
+                    <div class="product__image">
+                        <img src="img/Product21.jpg" alt="Armani-Aqua-Di-Gio-Profondo-Men-Blue" class="product__img">
+                    </div>
+                    <div class="product__data">
+                        <h2 class="product__name">Aqua Di Gio Profondo</h2>
+                        <p class="product__price">Price - <span>$133.99</span></p>
+                        <p class="product__desc">Sophisticated aquatic-woody scent. Top notes of bergamot and marine
+                            accord;
+                            heart includes rosemary, sage, geranium; base has incense and patchouli—designed for a
+                            long-lasting, elegant masculine aura.</p>
+                        <a href="#" class="cart__icon"><i class="fa fa-shopping-cart"></i></a>
+                    </div>
+                    <button onclick="window.location.href='details.html'" class="btn">View Detail</button>
+                </div>
+
+                <div class="product__item">
+                    <div class="product__image">
+                        <img src="img/Product20.jpg" alt="Chanel-chance-eau-tendre" class="product__img">
+                    </div>
+                    <div class="product__data">
+                        <h2 class="product__name">Chance Eau Tendre</h2>
+                        <p class="product__price">Price - <span>$150</span></p>
+                        <p class="product__desc">A delicate, radiant fruity-floral with citrusy grapefruit and quince,
+                            soft
+                            jasmine, rose, and a comforting white musk base. Introduced in 2010 (EDT) and 2019 (EDP),
+                            it's
+                            elegant, uplifting, and often described as a "soft whirlwind of happiness".</p>
+                        <a href="#" class="cart__icon"><i class="fa fa-shopping-cart"></i></a>
+                    </div>
+                    <button onclick="window.location.href='details.html'" class="btn">View Detail</button>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up">
+            <h2 class="page__title">Visit Us</h2>
+            <p class="visit">Get ready to meet the new you by visiting our experience store!</p>
+            <p class="visit">See our <a href="visit.html">store locations.</a></p>
+        </div>
+    </main>
+    <footer>
+        <div class="footer__container social">
+            <div class="footer__box">
+                <h3 class="footer__title">our social networks</h3>
+                <ul class="social__list">
+                    <li class="social__item"><a class="social__link youtube" href="#"><i class="fab fa-youtube"></i></a>
+                    </li>
+                    <li class="social__item"><a class="social__link instagram" href="#"><i
+                                class="fab fa-instagram"></i></a>
+                    </li>
+                    <li class="social__item"><a class="social__link facebook" href="#"><i
+                                class="fab fa-facebook"></i></a>
+                    </li>
+                    <li class="social__item"><a class="social__link viber" href="#"><i class="fab fa-viber"></i></a>
+                    </li>
+                    <li class="social__item"><a class="social__link twitter" href="#"><i class="fab fa-twitter"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__container links">
+            <div class="footer__box lg">
+                <div class="footer__list">
+                    <a href="index.html"><img src="img/Logo.png" class="shadow-drop-2-center" alt="Logo"></a>
+                </div>
+            </div>
+            <div class="footer__box">
+                <h3 class="footer__title">company</h3>
+                <ul class="footer__list">
+                    <li class="footer__item"><a class="footer__link" href="about.html"><i class="fa fa-arrow-right"></i>
+                            about us</a></li>
+                    <li class="footer__item"><a class="footer__link" href="shop.html"><i class="fa fa-arrow-right"></i>
+                            shop</a></li>
+                    <li class="footer__item"><a class="footer__link" href="contact.html"><i
+                                class="fa fa-arrow-right"></i>
+                            contact us</a></li>
+                    <li class="footer__item"><a class="footer__link" href="visit.html"><i class="fa fa-arrow-right"></i>
+                            visit us</a></li>
+                </ul>
+            </div>
+            <div class="footer__box">
+                <h3 class="footer__title">store</h3>
+                <ul class="footer__list">
+                    <li class="footer__item"><a class="footer__link" href="#"><i class="fa fa-arrow-right"></i> men</a>
+                    </li>
+                    <li class="footer__item"><a class="footer__link" href="#"><i class="fa fa-arrow-right"></i>
+                            women</a>
+                    </li>
+                    <li class="footer__item"><a class="footer__link" href="#"><i class="fa fa-arrow-right"></i>
+                            unisex</a></li>
+                    <li class="footer__item"><a class="footer__link" href="#"><i class="fa fa-arrow-right"></i> best
+                            sellers</a></li>
+                </ul>
+            </div>
+            <div class="footer__box">
+                <h3 class="footer__title">help</h3>
+                <ul class="footer__list">
+                    <li class="footer__item"><a class="footer__link" href="#"><i class="fa fa-arrow-right"></i> FAQs</a>
+                    </li>
+                    <li class="footer__item"><a class="footer__link" href="#"><i class="fa fa-arrow-right"></i> delivery
+                            policy</a>
+                    </li>
+                    <li class="footer__item"><a class="footer__link" href="#"><i class="fa fa-arrow-right"></i> privacy
+                            policy</a>
+                    </li>
+                    <li class="footer__item"><a class="footer__link" href="#"><i class="fa fa-arrow-right"></i> return &
+                            exchage policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__container pay">
+            <div class="footer__box">
+                <h3 class="footer__title">ways to pay</h3>
+                <ul class="pay__list">
+                    <li class="pay__item"><a class="pay__link" href="#"><img src="img/Payment1.svg" alt="Payment1"></a>
+                    </li>
+                    <li class="pay__item"><a class="pay__link" href="#"><img src="img/Payment2.svg" alt="Payment2"></a>
+                    </li>
+                    <li class="pay__item"><a class="pay__link" href="#"><img src="img/Payment3.svg" alt="Payment3"></a>
+                    </li>
+                    <li class="pay__item"><a class="pay__link" href="#"><img src="img/Payment4.svg" alt="Payment4"></a>
+                    </li>
+                    <li class="pay__item"><a class="pay__link" href="#"><img src="img/Payment5.svg" alt="Payment5"></a>
+                    </li>
+                    <li class="pay__item"><a class="pay__link" href="#"><img src="img/Payment6.svg" alt="Payment6"></a>
+                    </li>
+                    <li class="pay__item"><a class="pay__link" href="#"><img src="img/Payment7.svg" alt="Payment7"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__container copy">
+            <p class="copyright">&copy; 2025 Next Retail Limited trading as Violetta. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll_to_top">
+        <i class="fa fa-chevron-up"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            delay: 100
+        });
+    </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            effect: "fade",
+            loop: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+        });
+    </script>
+</body>
+
+</html>
